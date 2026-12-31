@@ -6,3 +6,6 @@ Previews of report pages (png files)
 
 # Projectfile (pbip-Project)
 Final Power-BI-Report -  „Inventory-Management-Analysis.pbix“
+
+# Notice
+All data used is fictitious sample data for practise and demonstration purpose
