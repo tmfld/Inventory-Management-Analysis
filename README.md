@@ -4,7 +4,7 @@ This Inventory-Management-Report provides an analysis of stock levels, movements
 # Report Preview (Assets)
 Previews of report pages (png files)
 
-# Projectfile (pbip-Project)
+# Projectfile (pbix-Project)
 Final Power-BI-Report -  „Inventory-Management-Analysis.pbix“
 
 # Notice
